@@ -1,0 +1,130 @@
+/* ------------------ MAIN APP ------------------ */
+
+.stApp{
+    background:#0F172A;
+    color:white;
+}
+
+/* Main Container */
+
+.block-container{
+    max-width:1250px;
+    padding-top:1rem;
+}
+
+/* ------------------ HERO ------------------ */
+
+.hero{
+
+background:linear-gradient(135deg,#DC2626,#2563EB);
+
+padding:25px;
+
+border-radius:20px;
+
+text-align:center;
+
+color:white;
+
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+
+margin-bottom:25px;
+
+}
+
+.hero h1{
+
+font-size:42px;
+
+margin-bottom:3px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+/* ------------------ SIDEBAR ------------------ */
+
+section[data-testid="stSidebar"]{
+
+background:#111827;
+
+}
+
+/* ------------------ METRICS ------------------ */
+
+div[data-testid="metric-container"]{
+
+background:#1E293B;
+
+border-radius:15px;
+
+padding:20px;
+
+border:1px solid #334155;
+
+}
+
+/* ------------------ BUTTON ------------------ */
+
+.stButton>button{
+
+background:#DC2626;
+
+color:white;
+
+font-size:20px;
+
+font-weight:bold;
+
+border-radius:12px;
+
+height:55px;
+
+width:100%;
+
+border:none;
+
+}
+
+.stButton>button:hover{
+
+background:#B91C1C;
+
+}
+
+/* ------------------ INPUTS ------------------ */
+
+.stNumberInput,
+.stSelectbox{
+
+background:#1E293B;
+
+border-radius:10px;
+
+}
+
+/* ------------------ TABLE ------------------ */
+
+[data-testid="stDataFrame"]{
+
+background:#1E293B;
+
+}
+
+/* ------------------ TEXT ------------------ */
+
+h1,h2,h3,h4,h5,h6{
+
+color:white;
+
+}
+
+p{
+
+color:#CBD5E1;
+
+}
