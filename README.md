@@ -1,0 +1,289 @@
+# ❤️ Heart Disease Prediction using Machine Learning
+
+An end-to-end **Machine Learning web application** that predicts the likelihood of heart disease using a **Logistic Regression** model. The application provides real-time predictions, probability scores, clinical interpretation, personalized health recommendations, and a downloadable PDF medical report through an interactive **Streamlit** dashboard.
+
+🔗 **Live Demo:** https://heart-disease-prediction-logistic-regression.streamlit.app/
+
+---
+
+# 📖 Overview
+
+Heart disease remains one of the leading causes of death worldwide. Early identification of individuals at risk can assist healthcare professionals in making informed decisions.
+
+This project leverages **Machine Learning** to predict whether a patient is at risk of heart disease based on clinical attributes such as age, blood pressure, cholesterol level, ECG results, maximum heart rate, chest pain type, and other medical indicators.
+
+The application is designed with a clean, modern, and responsive interface that simulates a professional clinical decision support system.
+
+---
+
+# 🚀 Live Application
+
+### 🌐 Streamlit Cloud
+
+https://heart-disease-prediction-logistic-regression.streamlit.app/
+
+---
+
+# ✨ Features
+
+- ❤️ Heart Disease Risk Prediction
+- 🤖 Logistic Regression Machine Learning Model
+- 📊 Interactive Clinical Dashboard
+- 📈 Risk Probability Gauge
+- 📋 Patient Summary Report
+- 🩺 AI-Based Clinical Interpretation
+- 💡 Personalized Health Recommendations
+- 📄 Download Professional PDF Medical Report
+- 🌙 Modern Dark Theme UI
+- 📱 Responsive Layout
+- ⚡ Real-Time Prediction
+
+---
+
+# 📂 Project Structure
+
+```text
+Heart-Disease-Prediction/
+│
+├── app.py
+├── modal.pkl
+├── scaler.pkl
+├── columns.pkl
+├── utils.py
+├── style.css
+├── requirements.txt
+├── README.md
+│
+└── assets/
+    └── style.css
+   
+
+```
+
+---
+
+# 🧠 Machine Learning Workflow
+
+```text
+Dataset
+    │
+    ▼
+Data Cleaning
+    │
+    ▼
+Feature Engineering
+    │
+    ▼
+One-Hot Encoding
+    │
+    ▼
+Standard Scaling
+    │
+    ▼
+Train Logistic Regression
+    │
+    ▼
+Model Evaluation
+    │
+    ▼
+Model Serialization (.pkl)
+    │
+    ▼
+Streamlit Deployment
+```
+
+---
+
+# 📊 Dataset Information
+
+**Dataset:** UCI Heart Disease Dataset
+
+### Features Used
+
+| Feature | Description |
+|----------|-------------|
+| Age | Age of the patient |
+| Sex | Gender |
+| ChestPainType | Chest pain category |
+| RestingBP | Resting blood pressure |
+| Cholesterol | Serum cholesterol |
+| FastingBS | Fasting blood sugar |
+| RestingECG | ECG results |
+| MaxHR | Maximum heart rate |
+| ExerciseAngina | Exercise-induced angina |
+| Oldpeak | ST depression |
+| ST_Slope | ST segment slope |
+
+---
+
+# 🤖 Model Information
+
+| Property | Value |
+|----------|-------|
+| Algorithm | Logistic Regression |
+| Preprocessing | StandardScaler |
+| Encoding | One-Hot Encoding |
+| Classification | Binary |
+| Target | Heart Disease |
+
+---
+
+# 📈 Model Performance
+
+| Metric | Score |
+|---------|-------|
+| Model Accuracy | **81%+** |
+| Algorithm | Logistic Regression |
+| Prediction Type | Binary Classification |
+
+> The model achieved an accuracy of **over 81%** on the evaluation dataset, demonstrating reliable performance for educational and demonstration purposes.
+
+---
+
+# 🛠️ Tech Stack
+
+### Frontend
+
+- Streamlit
+- HTML
+- CSS
+- Plotly
+
+### Backend
+
+- Python
+
+### Machine Learning
+
+- Scikit-learn
+- Logistic Regression
+- StandardScaler
+
+### Data Processing
+
+- Pandas
+- NumPy
+
+### Model Storage
+
+- Joblib
+
+### Report Generation
+
+- ReportLab
+
+---
+
+# ⚙️ Installation
+
+## Clone the Repository
+
+```bash
+git clone https://github.com/Mohammad-Islam2004/Heart-Disease-Prediction.git
+```
+
+---
+
+## Navigate to Project Folder
+
+```bash
+cd Heart-Disease-Prediction
+```
+
+---
+
+## Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## Run the Application
+
+```bash
+streamlit run app.py
+```
+
+---
+
+# 📋 How It Works
+
+1. Enter the patient's medical information.
+2. Click **Analyze Patient**.
+3. The trained Logistic Regression model processes the input.
+4. Input data is standardized using the saved scaler.
+5. The model predicts whether the patient is at risk of heart disease.
+6. The dashboard displays:
+   - Prediction Result
+   - Risk Probability
+   - Confidence Score
+   - Clinical Interpretation
+   - Personalized Recommendations
+7. Download a professional PDF medical report.
+
+---
+
+
+# 💻 Requirements
+
+```
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+plotly
+reportlab
+```
+
+---
+
+# 🔮 Future Improvements
+
+- Deep Learning model integration
+- Multiple ML algorithm comparison
+- Explainable AI 
+- Patient history database
+- Authentication system
+- Doctor dashboard
+- REST API integration
+- Cloud database support
+- Multi-language support
+
+---
+
+# ⚠️ Disclaimer
+
+This application is intended for **educational, research, and portfolio purposes only**.
+
+The predictions generated by the machine learning model should **not** be considered a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical decisions.
+
+---
+
+# 👨‍💻 Author
+
+## Mohammad Islam
+
+**B.Tech – Computer Science & Engineering**
+
+- 🌐 Portfolio: https://mohammadislam.netlify.app/
+- 💼 LinkedIn: https://www.linkedin.com/in/mohammad-islam-khan-22esbcs301
+
+---
+
+# ⭐ Support
+
+If you found this project helpful:
+
+- ⭐ Star this repository
+- 🍴 Fork the repository
+- 🛠️ Contribute improvements
+- 📢 Share your feedback
+
+---
+
+## ❤️ Thank You for Visiting!
+
+If you like this project, don't forget to **⭐ Star** the repository and connect with me on GitHub.
